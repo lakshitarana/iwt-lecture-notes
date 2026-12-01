@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Portal | Chitkara University</title>
+
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+        }
+        header {
+            background-color: #8b0000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin-bottom: 8px;
+        }
+             nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 22px;
+            display: block;
+        }
+
+        nav a:hover {
+            background-color: #8b0000;
+        }
+
+        
+        main {
+            width: 90%;
+            max-width: 1100px;
+            margin: 25px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #8b0000;
+            margin-bottom: 15px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        
+        .dashboard {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #fceaea;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 180px;
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #8b0000;
+            margin-bottom: 10px;
+        }
+
+        
+        button {
+            background-color: #8b0000;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #600000;
+        }
+
+        /* Forms */
+        form {
+            max-width: 500px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: 2px solid #8b0000;
+            border-color: #8b0000;
+        }
+
+        
+        #message {
+            margin-top: 15px;
+            padding: 12px;
+            border-radius: 5px;
+            display: none;
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #8b0000;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+        
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+
+            nav a {
+                text-align: center;
+            }
+
+            main {
+                width: 95%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <p>Student Portal - Welcome to Your Academic Dashboard</p>
+    </header>
+
+    
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#courses">Courses</a>
+        <a href="#profile">My Profile</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    
+    <main>
+
+        
+        <section id="home">
+            <h2>Welcome, Student!</h2>
+            <p>
+                Welcome to the Chitkara University Student Portal.
+                Here you can check your academic details, view courses,
+                update your profile and submit feedback.
+            </p>
+            <button onclick="alert('Welcome to Chitkara Student Portal!')">
+                Get Started
+            </button>
+        </section>
+
+       
+        <section id="dashboard">
+            <h2>Student Dashboard</h2>
+
+            <div class="dashboard">
+
+                <div class="card">
+                    <h3>Student ID</h3>
+                    <p>CU2026001</p>
+                </div>
+
+                <div class="card">
+                    <h3>Program</h3>
+                    <p>B.Tech CSE</p>
+                </div>
+
+                <div class="card">
+                    <h3>Semester</h3>
+                    <p>1st Semester</p>
+                </div>
+
+            </div>
+        </section>
+
+        
+        <section id="courses">
+            <h2>My Courses</h2>
+
+            <table>
+                <tr>
+                    <th>Course Name</th>
+                    <th>Course Code</th>
+                    <th>Credits</th>
+                </tr>
+
+                <tr>
+                    <td>Programming in C</td>
+                    <td>CSE101</td>
+                    <td>4</td>
+                </tr>
+
+                <tr>
+                    <td>Web Development</td>
+                    <td>CSE102</td>
+                    <td>3</td>
+                </tr>
+
+                <tr>
+                    <td>Mathematics</td>
+                    <td>MAT101</td>
+                    <td>4</td>
+                </tr>
+
+                <tr>
+                    <td>Operating Systems</td>
+                    <td>CSE103</td>
+                    <td>3</td>
+                </tr>
+
+            </table>
+        </section>
+
+       
+        <section id="profile">
+            <h2>Update Student Profile</h2>
+
+            <form id="profileForm">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label for="course">Select Course:</label>
+                <select id="course" required>
+                    <option value="">Choose Course</option>
+                    <option>B.Tech CSE</option>
+                    <option>B.Tech IT</option>
+                    <option>B.Tech ECE</option>
+                </select>
+
+                <label for="address">Address:</label>
+                <textarea id="address" rows="4"
+                          placeholder="Enter your address"
+                          required></textarea>
+
+                <button type="submit">Update Profile</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+
+            <div id="message" role="status" aria-live="polite"></div>
+        </section>
+
+        >
+        <section id="feedback">
+            <h2>Student Feedback</h2>
+
+            <form id="feedbackForm">
+
+                <label for="rating">Rate Your Experience:</label>
+                <select id="rating" required>
+                    <option value="">Select Rating</option>
+                    <option>Excellent</option>
+                    <option>Good</option>
+                    <option>Average</option>
+                    <option>Poor</option>
+                </select>
+
+                <label for="comments">Your Feedback:</label>
+                <textarea id="comments" rows="4"
+                          placeholder="Write your feedback..."
+                          required></textarea>
+
+                <button type="submit">Submit Feedback</button>
+
+            </form>
+
+            <div id="feedbackMessage" role="status" aria-live="polite"></div>
+        </section>
+
+       
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: admissions@chitkara.edu.in</p>
+            <p>Website:
+                <a href="https://www.chitkara.edu.in/">
+                    Chitkara University
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    
+    <footer>
+        <p>&copy; 2026 Chitkara University Student Portal</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+
+    
+    <script>
+
+        document.getElementById("profileForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            document.getElementById("message").style.display = "block";
+
+            document.getElementById("message").textContent =
+                "Profile updated successfully!";
+
+        });
+
+        document.getElementById("feedbackForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            document.getElementById("feedbackMessage").textContent =
+                "Thank you! Your feedback has been submitted.";
+
+            document.getElementById("feedbackMessage").style.display =
+                "block";
+
+        });
+
+    </script>
+
+</body>
+</html>
